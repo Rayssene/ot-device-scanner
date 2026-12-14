@@ -1,0 +1,8 @@
+Scanning 1 host(s): Modbus [502, 5020], OPC UA [4840] ...
+
+ip         port  protocol    vendor                product                  order_number      firmware  status
+--------------------------------------------------------------------------------------------------------------
+127.0.0.1  4840  OPC UA      Demo Drives AG        Demo Edge Gateway EG-20                    2.7.0     ok    
+127.0.0.1  5020  Modbus TCP  Demo Automation GmbH  Demo PLC 1200            DA-PLC-1200-0AB0  V4.2.1    ok    
+
+2 device(s) found, inventory written to docs/example_inventory.csv
